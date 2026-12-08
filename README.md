@@ -2,13 +2,13 @@
 
 ### Hydrogeologist | Groundwater Modelling & Scientific Visualisation
 
-I am a hydrogeologist working with groundwater flow models and
-MODFLOW, with a focus on scientific visualisation and the
-interpretation of numerical modelling results.
+I am a hydrogeologist working with groundwater flow models
+using MODFLOW and FEFLOW (DHI), with a focus on scientific
+visualisation and the interpretation of numerical modelling results.
 
 ## Focus Areas
 
-- Groundwater flow modelling
+- Groundwater flow modelling with MODFLOW and FEFLOW
 - Hydraulic head and drawdown visualisation
 - Pumping and dewatering visualisation
 - Groundwater water budget analysis
@@ -30,8 +30,8 @@ Pump Viewer provides:
 - Water budget analysis
 - Time-dependent visualisation and animation
 
-Pump Viewer is a view-only post-processing application,
-tested with Processing Modflow (PMWIN) output.
+Pump Viewer is a view-only post-processing application for
+MODFLOW results, tested with Processing Modflow (PMWIN) output.
 It is not a numerical groundwater flow solver.
 
 Version 1.0.0 is available under the MIT License.
@@ -52,4 +52,4 @@ and scientific software developers are welcome.
 
 ---
 
-*Hydrogeology · Groundwater Modelling · MODFLOW · Open Science*
+*Hydrogeology · Groundwater Modelling · MODFLOW · FEFLOW · Open Science*
